@@ -5,9 +5,9 @@
 }
 
 :root {
-  --primary-color: hsl(0, 60%, 20%);
+  --primary-color: hsl(0, 100%, 90%);
   --secondary-color: hsl(0, 60%, 35%);
-  --highlight-color: antiquewhite;
+  --highlight-color: rgb(58, 37, 37);
 
   --text-primary-color: var(var(--primary-color));
 
